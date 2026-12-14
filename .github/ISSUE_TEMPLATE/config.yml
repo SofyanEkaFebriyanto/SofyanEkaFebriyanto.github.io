@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: GitHub Discussions
+    url: https://github.com/SofyanEkaFebriyanto/SofyanEkaFebriyanto.github.io/discussions
+    about: Ask questions and share ideas with the community
+  - name: Security advisories
+    url: https://github.com/SofyanEkaFebriyanto/SofyanEkaFebriyanto.github.io/security/advisories/new
+    about: Report a vulnerability privately instead of opening a public issue
